@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CalculatorClone" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.CalculatorClone" parent="Base.Theme.CalculatorClone" />
+
+    <style name="CalcBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/circle_ripple_btn</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="CalcBtn.Number" parent="CalcBtn">
+        <item name="android:textColor">@color/calc_text_black</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="CalcBtn.Blue" parent="CalcBtn">
+        <item name="android:textColor">@color/calc_blue</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calc_blue">#4285F4</color>
+    <color name="calc_bg">#FFFFFF</color>
+    <color name="calc_text_gray">#666666</color>
+    <color name="calc_text_black">#000000</color>
+    <color name="calc_btn_ripple">#E0E0E0</color>
+</resources>
